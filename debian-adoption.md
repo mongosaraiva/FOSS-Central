@@ -64,11 +64,15 @@ For a longer list of organizations that describe how and why they use Debian, se
 - [Q4OS](https://q4os.org/)
 - [Kali Linux](https://www.kali.org/)
 - [DietPi](https://dietpi.com/)
+- [PikaOS]()
+- 
 
 
 ## Ref:
 
 https://www.debian.org/users/
+
+https://distrowatch.com/search.php?basedon=Debian
 
 https://www.itpro.com/software/30308/google-moves-internal-systems-from-ubuntu-to-debian
 
