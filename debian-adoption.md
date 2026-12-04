@@ -46,6 +46,15 @@ As of November 2026, these are some notable examples.
 
 For a longer list of organizations that describe how and why they use Debian, see the official page: https://www.debian.org/users/
 
+## 4. Built on top of Debian
+
+- [Raspberry Pi](https://www.raspberrypi.com/)
+- [Proxmox](https://www.proxmox.com)
+- [TrueNAS Scale](https://www.truenas.com/)
+- [CuteFishOS](https://cutefish.org/)
+- [FreePBX](https://www.freepbx.org/)
+- [openKylin](https://www.openkylin.top/)
+
 
 ## Ref:
 
