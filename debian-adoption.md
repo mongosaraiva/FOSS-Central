@@ -54,6 +54,11 @@ For a longer list of organizations that describe how and why they use Debian, se
 - [CuteFishOS](https://cutefish.org/)
 - [FreePBX](https://www.freepbx.org/)
 - [openKylin](https://www.openkylin.top/)
+- [OpenMediaVault](https://www.openmediavault.org/)
+- [Linux Mint Debian Edition (LMDE)](https://linuxmint.com/download_lmde.php)
+- [LibreELEC](https://libreelec.tv/)
+- [OSMC](https://osmc.tv/)
+- []()
 
 
 ## Ref:
