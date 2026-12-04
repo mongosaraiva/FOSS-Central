@@ -58,7 +58,12 @@ For a longer list of organizations that describe how and why they use Debian, se
 - [Linux Mint Debian Edition (LMDE)](https://linuxmint.com/download_lmde.php)
 - [LibreELEC](https://libreelec.tv/)
 - [OSMC](https://osmc.tv/)
-- []()
+- [Devuan](https://www.devuan.org/)
+- [Antix](https://antixlinux.com/)
+- [MX Linux](https://antixlinux.com/)
+- [Q4OS](https://q4os.org/)
+- [Kali Linux](https://www.kali.org/)
+- [DietPi](https://dietpi.com/)
 
 
 ## Ref:
