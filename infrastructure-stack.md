@@ -5,6 +5,20 @@ This infrastructure stack is designed for a self-hosted private data center and 
 - OPNsense, runs on FreeBSD.
   
 
+
+|Solution|DNS Entry|
+|---------|-----|
+|Bookstack|docs.mycompany.local|
+|Bitwarden|pass.mycompany.local|
+|Zabbix|mon.mycompany.local|
+|Wazuh|sec.mycompany.local|
+|GLPI|
+|NextCloud|colab.mycompany.local|
+|Proxmox Datacenter Manager|pdm.mycompany.local|
+||mail.mycompany.local|
+
+
+
 | Infrastructure Layer | Proposed Solution | Primary Function |
 | --- | --- | --- |
 | Server Virtualization | Proxmox VE | Virtual machines and LXC containers |
