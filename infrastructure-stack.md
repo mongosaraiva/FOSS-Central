@@ -16,7 +16,8 @@ This infrastructure stack is designed for a self-hosted private data center and 
 |NextCloud|colab.mycompany.local|
 |Proxmox Datacenter Manager|pdm.mycompany.local|
 ||mail.mycompany.local|
-
+||portal.mycompany.local|
+|OpenSense+OpenVPN|vpn.mycompany.local|
 
 
 | Infrastructure Layer | Proposed Solution | Primary Function |
