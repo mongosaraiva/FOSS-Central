@@ -1,12 +1,12 @@
 
 # Open-Source Enterprise Stack
 
-This Enterprise stack is designed for a self-hosted private data center and is built on open-source software. It is centered on Debian GNU/Linux, and most of its platform components are Debian-based. The exception are;
-- OPNsense, runs on FreeBSD.
+This Enterprise stack is designed for a self-hosted private data center and is built on open-source software. It is centered on Debian GNU/Linux, and most of its platform components are Debian-based. The exception being OPNsense, which is based on FreeBSD.
   
 
+# The Stack
 
-|Solution|DNS Entry|Primary Function|
+|Software|DNS Entry|Primary Function|
 |---------|-----|----|
 |Proxmox VE|pve.mycompany.local|Virtual machines and LXC containers|
 |TrueNAS|nas.mycompany.local|Central NAS, SAN and shared storage|
