@@ -16,8 +16,8 @@ This Enterprise stack is designed for a self-hosted private data center and is b
 | OpenTofu | — | Infrastructure as code; declaratively provisions and manages cloud and on-premises resources |
 | OpenBao | bao.mycompany.local | Secrets and encryption management, including credentials, keys and PKI certificates |
 | Gitea | git.mycompany.local | Git repositories, CI/CD pipelines and container registry |
-| Ansible | — | Infrastructure automation, configuration management and application deployment |
 | PostgreSQL / MariaDB | — | Relational database shared by the business apps |
+| Ansible | — | Infrastructure automation, configuration management and application deployment |
 |Samba AD DC + Keycloak | dc.mycompany.local | entral directory (LDAP/Kerberos/DNS, AD-compatible) with SSO, OIDC/SAML and MFA|
 | BookStack | docs.mycompany.local | Internal knowledge base and documentation wiki |
 | Bitwarden | pass.mycompany.local | Password and secure credential management |
